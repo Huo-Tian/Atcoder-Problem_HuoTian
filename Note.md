@@ -6,9 +6,9 @@
 
 全称Atcoder-Problem_HuoTian，简称APH
 
-2.现在更新到ABC413 ~ ABC467, AWC0001 ~ AWC0004
+2.现在更新到ABC413 ~ ABC487, AWC0001 ~ AWC0004
 
-3.目前为135文件(C++ + markdown, 包含.vscode、代码文件夹、Markdown)。
+3.目前为???文件(C++ + markdown, 包含.vscode、代码文件夹、Markdown)。
 
 4.每周（有可能延迟）更新~
 
@@ -20,7 +20,7 @@
 
 本项目协议为Apache License 2.0.
 
-Huotian© 2025-2026 允许复刻
+Huotian© 2025-2026 除授权允许复刻权限之外，不允许复刻
 
 Wrote in Xi'an, Shaanxi, China.
 ***Huo-Tian & HuoTian2016 & Huo-Tian2016***
