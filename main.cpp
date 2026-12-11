@@ -1,6 +1,6 @@
-#include <iostream>
-
-int main() {
-    std::cout << "Hello, World!" << std::endl;
-    return 0;
-}
+3x+7y+z=3.15
+4x+10y+z=4.2
+x=1.05-3y
+7.35-4y+2z=7.35
+2z=4y
+z=2y
